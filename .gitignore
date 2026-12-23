@@ -1,0 +1,6 @@
+publish/
+installer/
+installer-linux/
+linux/node_modules/
+src/bin/
+src/obj/
